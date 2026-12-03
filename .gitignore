@@ -1,0 +1,6 @@
+*.elf
+*.bin
+*.pkg
+*.log
+*.o
+.DS_Store
